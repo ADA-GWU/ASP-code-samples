@@ -18,6 +18,6 @@ class Porsche < Car
 end
 
 Car.new.call_car_mileage
-#  "I returns mileage of a Car"
+#  "I return mileage of a Car"
 Porsche.new.call_porsche_mileage
-#  "I returns mileage of a Porsche"
+#  "I return mileage of a Porsche"
